@@ -10,7 +10,7 @@
 
 ## The problem
 
-Breadsync is a subscription software business. To see how the business was doing, someone had to pull billing reports by hand and piece them together. That meant the numbers were always a little out of date, and nobody was watching retention closely.
+Breadsync is a subscription software business. Before this project, the owner had no reporting at all: no regular view of revenue, trial-to-paid conversion or churn, and nobody was watching retention.
 
 ## What I built
 
@@ -20,7 +20,7 @@ A live dashboard in Google Sheets, a tool the owner already knew and used every 
 - The sheet turns those records into the numbers the owner actually cares about: monthly recurring revenue (MRR), paying subscribers, trial-to-paid conversion, customer churn, churned revenue and inactive customers.
 - Charts show each of those over the last 12 months.
 
-It replaced the hand-pulled billing reports completely.
+It gave the owner his first regular, up-to-date view of how the business was doing.
 
 ## What it showed
 
@@ -30,6 +30,14 @@ It replaced the hand-pulled billing reports completely.
 ## What I did about the churn spike
 
 Catching the problem was only useful if something happened next. I launched **automated retention and win-back emails** to reach customers who had canceled or gone quiet, instead of letting them drift away.
+
+## Defining the metrics
+
+The hardest part wasn't the automation. It was deciding exactly what each number means, so the owner can trust it.
+
+- **Churn:** a customer who had a paid subscription and then cancelled or stopped paying. People whose free trial ended without paying aren't counted as churn; they show up in trial-to-paid conversion instead.
+- **Complete months only:** trends compare full months, so a month that isn't over yet doesn't look like a drop.
+- **MRR, before and after commissions:** the dashboard shows headline MRR, the standard number, and MRR after affiliate commissions, which is the money the business actually keeps.
 
 ## Judgment calls
 
