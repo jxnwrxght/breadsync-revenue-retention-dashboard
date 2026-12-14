@@ -33,7 +33,7 @@ Catching the problem was only useful if something happened next. I launched **au
 
 ## Judgment calls
 
-- **Used the tool the owner already lives in.** The dashboard is a Google Sheet, not a new BI product, so there was nothing new to learn or pay for, and it actually gets looked at.
+- **Used the tool the owner already lives in.** The dashboard is a Google Sheet, not a new BI product, because the owner already knew it and used it every day, so there was nothing new to learn.
 - **Made stale data obvious.** The sync writes a log line every time it runs, so anyone can tell at a glance whether the numbers are fresh instead of trusting a chart that quietly stopped updating.
 - **Shared the work without sharing the finances.** Dollar amounts are blurred in the screenshot and the workflow export uses made-up demo records, so the project can be shown publicly without exposing the business or its customers.
 
